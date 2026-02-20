@@ -1,7 +1,7 @@
 # Проект «Большое путешествие»
 
 * Студент: [Oleksandr Shkola](https://up.htmlacademy.ru/ecmascript-individual/2/user/2502743).
-* Наставник: `Неизвестно`.
+* Наставник: `Елизавета  Махоткина`.
 
 ---
 
